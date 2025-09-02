@@ -2,14 +2,7 @@ import React from "react";
 
 function About() {
   return (
-    <div className="relative w-screen h-screen overflow-hidden">
-      {/* Background with overlay */}
-      <div className="absolute inset-0 bg-[url('/backgroundpuntacana.jpg')] bg-cover bg-center bg-no-repeat brightness-[.2] contrast-100 saturate-150"></div>
-      <div className="absolute inset-0 bg-gradient-to-b from-[#00000055] via-[#00000022] to-[#ffffff00]"></div>
-
-      {/* Content */}
-      <div className="relative z-10 flex flex-col h-full w-full">
-        <main className="flex-grow flex items-center justify-center px-4 text-center">
+        <main className="flex-grow flex items-center justify-center px-4 text-center h-screen w-screen">
           <section className="max-w-4xl bg-[#ffffffcc] backdrop-blur-sm border border-[#f1c40f40] rounded-2xl shadow-[0_8px_30px_rgba(0,0,0,0.2)] p-6 md:p-10 transition-all duration-300">
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-montserrat font-black text-[#006994] mb-4 drop-shadow-md">
               About Us
@@ -32,8 +25,6 @@ function About() {
             </p>
           </section>
         </main>
-      </div>
-    </div>
   );
 }
 
