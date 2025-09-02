@@ -2,7 +2,7 @@ import React from 'react'
 
 function Rent() {
   return (
-    <div>Rent</div>
+    <div className='h-screen flex items-center justify-center'>Rent</div>
   )
 }
 
