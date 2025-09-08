@@ -1,8 +1,59 @@
 @import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&display=swap");
 @import "tailwindcss";
 
-@theme {
-  --font-lato: Lato, sans-serif;
-  --font-montserrat: Montserrat, sans-serif;
-  --font-pacifico: Pacifico, cursive;
+/* ============================================
+  TROPICAL BLISS - COLOR PALETTE
+  ============================================
+  This :root block is the single source of truth for all colors.
+*/
+:root {
+  /* PRIMARY COLORS */
+  --primary-color: #00A79D;   /* Deep Ocean Teal */
+  --primary-color-dark: #007A72;
+  --accent-color: #FF6F61;     /* Sunset Coral */
+
+  /* TEXT COLORS */
+  --text-primary: #0D474F;    /* Deep Jungle Slate */
+  --text-secondary: #5A7D7C;  /* Coastal Mist Gray */
+  --text-on-dark: #F0F5F5;    /* Light Cloud */
+
+  /* BACKGROUND COLORS */
+  --background-light: #FAF8F5; /* Warm Sand */
+  --background-dark: #005A55;  /* Midnight Teal */
+  --background-card: #FFFFFF; /* Pure White */
+
+  /* UTILITY & NEUTRAL COLORS */
+  --neutral-light: #E0E7E7;   /* Light Pebble Gray */
+  --success-color: #2E8540;   /* Lush Leaf Green */
+  --error-color: #D32F2F;     /* Hibiscus Red */
 }
+
+/* ============================================
+  THEME EXTENSION BLOCK
+  ============================================
+  Maps the root variables for use in frameworks like Tailwind.
+*/
+@theme {
+  /* FONT FAMILY DEFINITIONS */
+  --font-montserrat: 'Montserrat', sans-serif;
+  --font-lato: 'Lato', sans-serif;
+  --font-pacifico: 'Pacifico', cursive;
+
+  /* COLOR DEFINITIONS (Referencing :root variables) */
+  --color-primary: var(--primary-color);
+  --color-primary-dark: var(--primary-color-dark);
+  --color-accent: var(--accent-color);
+  
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-on-dark: var(--text-on-dark);
+
+  --color-background-light: var(--background-light);
+  --color-background-dark: var(--background-dark);
+  --color-background-card: var(--background-card);
+  
+  --color-neutral-light: var(--neutral-light);
+  --color-success: var(--success-color);
+  --color-error: var(--error-color);
+}
+

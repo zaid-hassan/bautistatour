@@ -1,5 +1,4 @@
 import TourCard from "./TourCard";
-// We no longer need to import `tours` here, as it's passed down as a prop.
 
 export default function TourList({ tours, onTourClick }) {
   return (
@@ -9,7 +8,7 @@ export default function TourList({ tours, onTourClick }) {
           <TourCard 
             key={tour.id} 
             tour={tour} 
-            onTourClick={onTourClick} // Pass the handler to each card
+            onTourClick={onTourClick} 
           />
         ))}
       </div>
