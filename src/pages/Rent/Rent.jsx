@@ -1,26 +1,35 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
-import { cars } from "./cars";
-import CarList from "./CarList";
+import { tours } from "./tours";
+import TourList from "./TourList";
 
-function Rent() {
+function ToursPage() {
   const navigate = useNavigate();
 
-  const handleRentClick = (car) => {
-    // Navigate to checkout with the carId
-    navigate(`/checkout/${car.id}`);
+  // This function will be triggered when a "View Details" button is clicked
+  const handleTourClick = (tour) => {
+    // We navigate to a details page using the tour's unique 'slug'
+    // This creates clean URLs like /tours/parasailing
+    navigate(`/tours/${tour.slug}`);
   };
 
   return (
-    <main className="min-h-fit flex flex-col items-center justify-center px-4 py-12 text-center w-screen mx-auto">
-      <h2 className="text-4xl font-bold mb-12 text-white/80 mt-11">
-        Available Cars for Rent
-      </h2>
-
-      {/* ✅ Cars Grid via CarList */}
-      <CarList cars={cars} onRentClick={handleRentClick} />
+    <main className="min-h-screen w-full bg-gray-100">
+      <div className="container mx-auto px-4 py-12">
+        <div className="text-center">
+            <h1 className="text-4xl font-extrabold text-gray-900 sm:text-5xl mt-10">
+                Our Adventure Tours
+            </h1>
+            <p className="mt-4 max-w-2xl mx-auto text-xl text-gray-500">
+                Unforgettable experiences in the heart of the Caribbean.
+            </p>
+        </div>
+        
+        {/* We pass the tours data and the click handler to the list component */}
+        <TourList tours={tours} onTourClick={handleTourClick} />
+      </div>
     </main>
   );
 }
 
-export default Rent;
+export default ToursPage;
