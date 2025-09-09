@@ -14,7 +14,7 @@ export default function TourDetails() {
     );
   }
 
-  const whatsappLink = `https://wa.me/YOUR_PHONE_NUMBER?text=${encodeURIComponent(
+  const whatsappLink = `https://wa.me/+18299696036?text=${encodeURIComponent(
     tour.integrations.whatsapp.query
   )}`;
 

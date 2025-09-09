@@ -1,5 +1,9 @@
 import React from "react";
 
+const whatsappLink = `https://wa.me/+18299696036?text=${encodeURIComponent(
+  "Hello! I'm interested in booking a tour. Could you please provide more details?"
+  )}`;
+
 function Home() {
   return (
     <main className="flex-grow flex flex-col items-center justify-center px-4 text-center h-screen w-screen">
@@ -8,29 +12,28 @@ function Home() {
           Welcome to
         </h1>
 
-        <div className="flex flex-col items-center justify-center my-4">
+        <div className="flex flex-col items-center justify-center my-4 space-y-1">
           <span className="text-transparent font-pacifico bg-clip-text bg-gradient-to-r from-yellow-300 via-orange-400 to-pink-400 text-5xl md:text-7xl font-extrabold drop-shadow-md">
             Punta Cana
           </span>
           <span className="text-transparent font-pacifico bg-clip-text bg-gradient-to-r from-yellow-400 to-orange-400 text-4xl md:text-6xl -mt-2 font-extrabold drop-shadow-md">
-            Rent Car
+            Tours
           </span>
         </div>
 
         <div className="font-lato text-white/40">Founded since 2018</div>
 
         <p className="text-white/90 font-lato leading-relaxed text-sm sm:text-base md:text-lg mt-4 drop-shadow">
-          Your tropical car rental destination! 🌴
+          Discover unforgettable experiences in Punta Cana 🌴  
           <br />
-          We offer a wide range of vehicles and provide a seamless and
-          convenient experience for travelers in Punta Cana.
+          From thrilling adventures to relaxing getaways, we craft seamless tours designed for every traveler.
         </p>
       </div>
 
       {/* Buttons */}
       <div className="mt-11 flex gap-4 flex-col lg:flex-row">
         <a
-          href="https://wa.me/+18299696036"
+          href={whatsappLink}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-montserrat font-semibold py-2 px-6 rounded-xl shadow-lg transition-all duration-300 user-select-none"

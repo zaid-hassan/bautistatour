@@ -16,7 +16,7 @@ createRoot(document.getElementById("root")).render(
         <Route path="/" element={<App />}>
           <Route index element={<Home />} />
           <Route path="about" element={<About />} />
-          <Route path="rent" element={<Tours />} />
+          <Route path="tours" element={<Tours />} />
           <Route path="/tours/:slug" element={<TourDetails />} />
           <Route path="support" element={<Support />} />
         </Route>

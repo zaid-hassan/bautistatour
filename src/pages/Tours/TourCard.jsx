@@ -45,7 +45,7 @@ export default function TourCard({ tour, onTourClick }) {
             </div>
             <button 
               onClick={() => onTourClick(tour)} 
-              className="mt-3 w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg transition-colors duration-300"
+              className="mt-3 w-full bg-teal-500 hover:bg-teal-600 text-white font-bold py-2 px-4 rounded-lg transition-colors duration-300"
             >
                 View Details
             </button>

@@ -54,22 +54,22 @@ function Navbar() {
           {/* Desktop Menu */}
           <ul className="hidden md:flex items-center gap-8 text-sm font-medium">
             <li>
-              <Link to="/" className="hover:text-blue-600 transition-colors">
+              <Link to="/" className="hover:text-teal-500 transition-colors">
                 Home
               </Link>
             </li>
             <li>
-              <Link to="/about" className="hover:text-blue-600 transition-colors">
+              <Link to="/about" className="hover:text-teal-500 transition-colors">
                 About
               </Link>
             </li>
             <li>
-              <Link to="/tours" className="hover:text-blue-600 transition-colors">
+              <Link to="/tours" className="hover:text-teal-500 transition-colors">
                 Tours
               </Link>
             </li>
             <li>
-              <Link to="/support" className="hover:text-blue-600 transition-colors">
+              <Link to="/support" className="hover:text-teal-500 transition-colors">
                 Support
               </Link>
             </li>
@@ -79,7 +79,7 @@ function Navbar() {
           <div className="hidden md:block">
             <Link
               to="/tours"
-              className="bg-blue-600 px-5 py-2.5 rounded-lg text-white text-sm font-bold transition-all duration-300 hover:bg-blue-700 shadow-md hover:shadow-lg"
+              className="bg-teal-500 px-5 py-2.5 rounded-lg text-white text-sm font-bold transition-all duration-300 hover:bg-teal-600 shadow-md hover:shadow-lg"
             >
               Book a Tour
             </Link>
@@ -129,7 +129,7 @@ function Navbar() {
         <div className="p-4 border-t border-gray-200">
             <Link
                 to="/tours"
-                className="block text-center bg-blue-600 px-4 py-3 w-full mx-auto rounded-lg text-white font-montserrat font-semibold transition-all duration-300 hover:bg-blue-700 shadow"
+                className="block text-center bg-teal-500 px-4 py-3 w-full mx-auto rounded-lg text-white font-montserrat font-semibold transition-all duration-300 hover:bg-teal-600 shadow"
                 onClick={closeMenu}
             >
                 Book a Tour
