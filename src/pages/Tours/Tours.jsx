@@ -17,7 +17,7 @@ function Tours() {
         {/* Heading */}
         <div className="text-center mb-14">
           <h1 className="text-4xl sm:text-5xl font-extrabold text-[#2c3e50] drop-shadow-sm">
-            🌴 Our Adventure Tours
+            Our Adventure Tours
           </h1>
           <p className="mt-4 max-w-2xl mx-auto text-lg sm:text-xl text-[#34495e] leading-relaxed">
             Unforgettable experiences in the heart of the Caribbean — where every moment becomes a memory.

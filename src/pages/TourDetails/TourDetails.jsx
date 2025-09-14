@@ -110,10 +110,10 @@ export default function TourDetails() {
                   rel="noopener noreferrer"
                   className="block w-full text-center bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-4 rounded-xl shadow-md transition duration-200"
                 >
-                  💬 Contact on WhatsApp
+                  Contact on WhatsApp
                 </a>
                 <button className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-xl shadow-md transition duration-200">
-                  💳 Book with PayPal
+                  Book with PayPal
                 </button>
               </div>
             </div>

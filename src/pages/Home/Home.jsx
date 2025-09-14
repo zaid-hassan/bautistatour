@@ -25,6 +25,7 @@ function HeroCarousel() {
           key={i}
           src={src}
           alt={`Slide ${i + 1}`}
+          loading="lazy"
           className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ${
             i === current ? "opacity-100" : "opacity-0"
           }`}
@@ -79,6 +80,7 @@ function FeaturedTours() {
             <img
               src={tour.featuredImage}
               alt={tour.title}
+              loading="lazy"
               className="w-full h-48 object-cover"
             />
             <div className="p-5">
@@ -143,6 +145,7 @@ function FilterableTours() {
             <img
               src={tour.featuredImage}
               alt={tour.title}
+              loading="lazy"
               className="w-full h-48 object-cover"
             />
             <div className="p-5">
